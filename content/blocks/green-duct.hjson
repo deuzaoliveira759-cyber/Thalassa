@@ -1,0 +1,13 @@
+type: Duct
+name: Green Duct
+description: Fast directional item duct for Thalassa logistics, built at zero resource cost.
+health: 90
+speed: 4
+alwaysUnlocked: true
+requirements: []
+category: distribution
+research: {
+  parent: core-thalassa
+  requiresUnlock: false
+  requirements: []
+}
