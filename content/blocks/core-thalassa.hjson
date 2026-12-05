@@ -7,12 +7,10 @@ itemCapacity: 4500
 unitCapModifier: 8
 unitType: alpha
 research: {
-  root: core-thalassa
 planet: thalassa
-requiresUnlock: false
-children: [
-  core-thalassa
-]
+  root: true
+  name: Thalassa
+  requiresUnlock: false
 }
 requirements: [
   copper/1200
