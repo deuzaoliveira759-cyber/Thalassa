@@ -6,7 +6,6 @@ tier: 2
 drillTime: 320
 liquidBoostIntensity: 1.5
 rotateSpeed: 2.5
-drawRim: true
 itemCapacity: 10
 alwaysUnlocked: true
 requirements: []
