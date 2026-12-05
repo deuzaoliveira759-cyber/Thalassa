@@ -7,7 +7,6 @@ drillTime: 320
 liquidBoostIntensity: 1.5
 rotateSpeed: 2.5
 drawRim: true
-heatColor: 21A72F
 itemCapacity: 10
 alwaysUnlocked: true
 requirements: []
