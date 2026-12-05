@@ -1,0 +1,7 @@
+name: Green Sand
+description: Fine, mineral-rich green sand harvested from Thalassa's coastal basins.
+color: 6EAB89
+hardness: 1
+cost: 0.5
+alwaysUnlocked: true
+research: core-thalassa
