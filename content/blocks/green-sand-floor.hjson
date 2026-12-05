@@ -1,0 +1,10 @@
+type: Floor
+name: Green Sand
+itemDrop: green-sand
+playerUnmineable: true
+mapColor: 6EAB89
+variants: 3
+wall: green-sand-wall
+attributes: {
+  oil: 0.1
+}
