@@ -1,0 +1,5 @@
+type: StaticWall
+name: Green Sand Wall
+mapColor: 4A7A60
+variants: 2
+itemDrop: green-sand
