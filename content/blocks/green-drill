@@ -1,0 +1,27 @@
+type: Drill
+name: Green Drill
+description: Lightweight expedition drill designed to harvest Green Sand and basic ores on Thalassa at zero resource cost.
+size: 2
+tier: 2
+drillTime: 320
+liquidBoostIntensity: 1.5
+rotateSpeed: 2.5
+drawRim: true
+heatColor: 21A72F
+itemCapacity: 10
+alwaysUnlocked: true
+requirements: []
+category: production
+research: {
+  parent: core-thalassa
+  requiresUnlock: false
+  requirements: []
+}
+consumes: {
+  liquid: {
+    liquid: water
+    amount: 0.06
+    booster: true
+    optional: true
+  }
+}
