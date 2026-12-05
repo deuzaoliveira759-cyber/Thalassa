@@ -1,0 +1,8 @@
+type: OreBlock
+name: Green Sand Ore
+itemDrop: green-sand
+oreDefault: true
+oreScale: 24.5
+oreThreshold: 0.84
+variants: 3
+mapColor: 6EAB89
