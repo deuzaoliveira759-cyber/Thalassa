@@ -13,7 +13,6 @@ planet: thalassa
   requiresUnlock: false
 }
 requirements: [
-  copper/1200
-  lead/800
+  green-sand/1200
 ]
 category: effect
