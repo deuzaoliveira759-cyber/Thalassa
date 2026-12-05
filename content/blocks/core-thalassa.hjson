@@ -1,0 +1,21 @@
+type: CoreBlock
+name: Core Thalassa
+description: Core of the Thalassa expedition. Armored and well-equipped with a compact storage capacity.
+health: 4200
+size: 3
+itemCapacity: 4500
+unitCapModifier: 8
+unitType: alpha
+research: {
+  root: core-thalassa
+planet: thalassa
+requiresUnlock: false
+children: [
+  core-thalassa
+]
+}
+requirements: [
+  copper/1200
+  lead/800
+]
+category: effect
