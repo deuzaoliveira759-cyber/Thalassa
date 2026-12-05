@@ -1,4 +1,4 @@
-type: OreBlock
+type: Ore
 name: Green Sand Ore
 itemDrop: green-sand
 oreDefault: true
