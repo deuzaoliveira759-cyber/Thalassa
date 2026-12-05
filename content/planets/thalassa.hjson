@@ -63,3 +63,4 @@ allowLaunchToNumbered: true
 clearSectorOnLose: true
 defaultCore: core-shard
 icon: planet
+defaultCore: core-thalassa
